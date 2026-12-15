@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-burgundy: #591C32;
+  --color-crimson: #9E243D;
+  --color-ivory: #F7F4ED;
+  --color-white: #FFFFFF;
+  --color-sand: #D8C6AE;
+  --color-charcoal: #252D29;
+  --color-willow: #B38B59;
+  --color-olive: #747B60;
+  --color-maroon: #32101D;
+
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-condensed: "Barlow Condensed", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F7F4ED;
+    color: #252D29;
+    scroll-behavior: smooth;
+  }
+}
+
+.font-serif-display {
+  font-family: var(--font-serif);
+}
+
+.font-condensed {
+  font-family: var(--font-condensed);
+}
+
+.tabular-price {
+  font-variant-numeric: tabular-nums;
+}
+
+.layer-section {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 1280px) {
+  .layer-section {
+    min-height: 100dvh;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
